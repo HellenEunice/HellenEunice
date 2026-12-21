@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner%20github.jpg" alt="Hellen Eunice Lanza — Marketing, Data & Technology" width="100%">
+  <img src="banner.webp" alt="Hellen Eunice Lanza — Marketing, Data & Technology" width="100%">
 </p>
 
 <h1 align="center">Hi, I'm Hellen Eunice Lanza 👋</h1>
