@@ -1,36 +1,76 @@
 <p align="center">
-  <img src="banner%20github.jpg" alt="Hellen Eunice banner" width="100%">
+  <img src="banner%20github.jpg" alt="Hellen Eunice Lanza — Marketing, Data & Technology" width="100%">
 </p>
 
-# Hi 👋, I'm Hellen Eunice Lanza
+<h1 align="center">Hi, I'm Hellen Eunice Lanza 👋</h1>
+<p align="center"><strong>Digital Marketing Specialist · Strategy × Creativity × Data × Technology</strong></p>
+<p align="center"><em>Different strengths. Greater possibilities.</em></p>
 
-### Marketing × Data × Automation × AI
-
-- 🔭 I'm currently working on **Growth marketing systems, CRM automations and AI-powered marketing tools.**
-
-- 🌱 I'm currently learning **MarTech, lifecycle marketing, experimentation, analytics and AI-assisted building.**
-
-- 👯 I'm looking to collaborate on **Growth, CRM, marketing automation, analytics and AI projects.**
-
-- 🤝 I'm looking for help with **Building better marketing tools, workflows and experiments.**
-
-- 💬 Ask me about **Building better marketing tools, workflows and experiments.**
-
-- 📫 How to reach me **helleneunicelanza@gmail.com**
-
-- ⚡ Fun fact **I’m equally happy analyzing a funnel, writing a campaign and automating what comes next.**
-
-- 📝 I regularly write articles on **[https://creaby.es/](https://creaby.es/)**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://github.com/HellenEunice" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="HellenEunice" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/www.linkedin.com/in/helleneunicelanza" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/helleneunicelanza" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/helleneunicelanza/">LinkedIn</a> ·
+  <a href="mailto:helleneunicelanza@gmail.com">Email</a> ·
+  <a href="https://helleneunice.github.io/Casa-Tari/">Explore Casa Tari</a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.mozilla.org/en-US/docs/Web/anaconda" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=anaconda" alt="anaconda" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/figma" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=figma" alt="figma" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/illustrator" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=illustrator" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/jupyter" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" alt="jupyter" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/matplotlib" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" alt="matplotlib" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/mysql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=mysql" alt="mysql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/numpy" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="numpy" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/pandas" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/photoshop" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=photoshop" alt="photoshop" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/postgresql" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=postgres" alt="postgresql" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/python" target="_blank" rel="noreferrer"> <img src="https://skillicons.dev/icons?i=py" alt="python" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/seaborn" target="_blank" rel="noreferrer"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/zapier" target="_blank" rel="noreferrer"> <img src="https://cdn.simpleicons.org/zapier/FF4A00" alt="zapier" width="40" height="40"/> </a></p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=HellenEunice&show_icons=true&locale=en&layout=compact" alt="HellenEunice" /></p>
+### About me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=HellenEunice&show_icons=true&locale=en" alt="HellenEunice" /></p>
+I connect marketing strategy, storytelling, analytics and technology to turn ideas into measurable digital experiences.
+
+My background combines **communications and digital marketing** with training in **business, data science and growth**. I enjoy working across disciplines: understanding an audience, developing a strategy, creating content, interpreting data and building systems that help teams work smarter.
+
+**Areas of interest:** Growth & CRO · CRM & Lifecycle Marketing · Digital Analytics · Marketing Automation · AI-assisted Workflows · Content & Brand Strategy.
+
+### Selected projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏛️ <a href="https://github.com/HellenEunice/Casa-Tari">Casa Tari — Marketing Hub 2027</a></h3>
+      <p>A conceptual, end-to-end digital marketing ecosystem for a Latin American independent design brand entering Spain. It brings together positioning, campaigns, ecommerce prototypes, CRM, community, paid media, SEO and performance measurement.</p>
+      <p><a href="https://helleneunice.github.io/Casa-Tari/"><strong>Explore the interactive Marketing Hub</strong></a></p>
+      <p><em>Marketing Strategy · Ecommerce · Lifecycle · Analytics · Creative Production</em></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 <a href="https://github.com/HellenEunice/ProSalesAnalytics">ProSalesAnalytics</a></h3>
+      <p>A data science project exploring weekly sales forecasting, product recommendations and customer segmentation for a food business, using real-world data with privacy-conscious handling.</p>
+      <p><em>Python · Pandas · Scikit-learn · Forecasting · Recommendation Systems</em></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📍 <a href="https://github.com/HellenEunice/RestaurantRecommendation">Restaurant Recommendation</a></h3>
+      <p>A location-based recommendation prototype using the Yelp public dataset, clustering and map visualizations to suggest nearby restaurants.</p>
+      <p><em>Python · K-means · Geospatial Analysis · Folium</em></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧩 What connects my work?</h3>
+      <p>Different problems need different perspectives. I bring together strategic thinking, creativity, data and technical curiosity — instead of treating them as separate disciplines.</p>
+      <p><strong>Nine disciplines. One mind. Greater possibilities.</strong></p>
+    </td>
+  </tr>
+</table>
+
+### Skills & tools
+
+| Discipline | Tools & capabilities |
+| --- | --- |
+| **Marketing Strategy & Growth** | Growth Marketing · Funnel Strategy · CRO · A/B Testing · Customer Research |
+| **Analytics & Measurement** | GA4 · Google Tag Manager · SQL · Power BI · Tableau · Excel |
+| **CRM & Lifecycle** | HubSpot · Mailchimp · Klaviyo · Segmentation · Email Marketing |
+| **Automation & AI** | Make · n8n · Workflow Design · AI-assisted Marketing |
+| **Content & Creative** | Content Strategy · Adobe Creative Cloud · CapCut · WordPress |
+| **Data & Development** | Python · Pandas · Scikit-learn · GitHub · HTML/CSS |
+
+### Currently exploring
+
+Building more connected marketing systems, sharpening my analytics and experimentation skills, and developing practical automation workflows that bridge **insight, action and measurement**.
+
+### Let's connect
+
+I'm interested in opportunities and collaborations across **digital marketing, growth, analytics, CRM and marketing operations**.
+
+📍 Madrid, Spain · 🌐 Spanish & English
+
+**[Connect on LinkedIn](https://www.linkedin.com/in/helleneunicelanza/) · [Get in touch](mailto:helleneunicelanza@gmail.com)**
